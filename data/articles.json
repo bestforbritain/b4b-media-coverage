@@ -3172,6 +3172,19 @@
     "data_source": "google_rss"
   },
   {
+    "id": "bb3201a93b34fb54a7e5bc3e3db5dba7",
+    "track": "best-for-britain",
+    "title": "",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNN3ZZTThhZVFVOGNGY0dDc1hVR0lOSzZkX0xTblZKRlZ1NjRQRWs0TnZNVDJZektDNnRORmpyRXA0Nnh0WlNjUFRvbENuZVVhNEprZjBxaHU0RGhhRTJxRmFuRU1WTmNoZ1cxSXRKc2x4Y0VzdFc4RGlOR2FjSnFWQV9EcnlId24zZDBzNjZ5U1pJUnhXaFdNeU1JVm1VeWI2RzVEajlKX3RzWmZnemVsbWtxazkwLTJ2Z0JudU9qd1d1RVNWaVJ2dlRXXzRPNTl2dm03V2xTbmZXdDdU?oc=5",
+    "source_name": "Facebook",
+    "source_domain": "facebook.com",
+    "published_at": "2026-11-20T08:00:00.000Z",
+    "first_seen_at": "2026-12-07T07:22:35.959Z",
+    "snippet": "",
+    "thumbnail_url": "",
+    "data_source": "google_rss"
+  },
+  {
     "id": "5192633b95aa65ea3581d09502fab512",
     "track": "uktbc",
     "title": "UK-EU SUMMIT DAY! But today is really the inevitable culmination of a process which began at least in public in July 2022. That is where the long-read, or indeed long road, should start. Readers I was there, but want to reflect a little on how it happened. https:/ - X",
@@ -15712,6 +15725,19 @@
     "source_domain": "facebook.com",
     "published_at": "2026-09-16T07:00:00.000Z",
     "first_seen_at": "2026-12-04T20:34:35.547Z",
+    "snippet": "",
+    "thumbnail_url": "",
+    "data_source": "google_rss"
+  },
+  {
+    "id": "27076427ad6d25c784fb320737cc1cba",
+    "track": "best-for-britain",
+    "title": "",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWVRadFFlQUxfd3BiWE4xTnJaTlFRNWZkVWpjcE01ZmNkclpZSlZqdUxfLXQxRXpacjF2aGJFMVBZZ3RSOWhxdG10ZnRuNUNLZmtscGpoUldsalNQLWVjRmF1SEl3UGtEYTIzcjdjYXBGaEdjSEZlT1k0U1lNREo1RlRJLUdMWXNmTmtXNVV1Z3Y5bUppTm9BQkNKSk1YdnBnaThJblNJTWdWNGRWNU5wUm9YemhmNWE4dGQtend3UjNHN2ZZMVkxZTNjeGlzMnpvTUM2b2dId1BDWnVv?oc=5",
+    "source_name": "Facebook",
+    "source_domain": "facebook.com",
+    "published_at": "2026-09-16T07:00:00.000Z",
+    "first_seen_at": "2026-12-07T07:22:35.959Z",
     "snippet": "",
     "thumbnail_url": "",
     "data_source": "google_rss"
