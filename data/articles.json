@@ -26871,6 +26871,19 @@
     "data_source": "google_rss"
   },
   {
+    "id": "aaafc3bf207168c169dc9254abafb6f3",
+    "track": "uktbc",
+    "title": "Best for Britain (EUR0009) - UK Parliament Committees - UK Parliament",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLRnhwTlpfU0cyZm8yYzdlWmdVeXZmNWdieGVnVFNwa29CdTZaYllMSjB2MlVRRXBGanVfcTRZMG93ZzZZak1USVBQUWx3T1RiaHZzaVVsRmd5TUFQZTVCV1BKeEVwb2ZJM3B1Q0x3?oc=5",
+    "source_name": "UK Parliament",
+    "source_domain": "committees.parliament.uk",
+    "published_at": "2025-06-07T13:59:38.000Z",
+    "first_seen_at": "2026-12-16T05:46:42.381Z",
+    "snippet": "&lt;a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBLRnhwTlpfU0cyZm8yYzdlWmdVeXZmNWdieGVnVFNwa29CdTZaYllMSjB2MlVRRXBGanVfcTRZMG93ZzZZak1USVBQUWx3T1RiaHZzaVVsRmd5TUFQZTVCV1BKeEVwb2ZJM3B1Q0x3?oc=5\" target=\"_blank\"&gt;Best for Britain (EUR0009) - UK Parliament Committees&lt;/a&gt;&amp;nbsp;",
+    "thumbnail_url": "",
+    "data_source": "google_rss"
+  },
+  {
     "id": "81039e7b31d383b35286d4520fc7689b",
     "track": "uktbc",
     "title": "The UK avoids Trump's steel tariffs hike - for now. Here's what you need to know. - UK Trade and Business Commission",
